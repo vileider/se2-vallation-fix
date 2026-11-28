@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Version>0.1.0</Version>
+    <DebugType>none</DebugType>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="Plugin/*.cs" />
+    <Reference Include="Game2.Simulation;VRage.Core;VRage.Core.Game;VRage.DCS;VRage.Library;VRage.Multiplayer">
+      <HintPath>$(SE2Bin)/%(Identity).dll</HintPath><Private>false</Private>
+    </Reference>
+    <Reference Include="0Harmony"><HintPath>$(HarmonyPath)</HintPath><Private>false</Private></Reference>
+  </ItemGroup>
+</Project>
