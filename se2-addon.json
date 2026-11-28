@@ -1,0 +1,7 @@
+{
+  "schema": 1,
+  "name": "Vallation Fix",
+  "version": "0.1.0",
+  "dll": "dist/0.1.0/VallationFix.dll",
+  "sha256": "bd0f7deb920f0f9240947eea82ff908d7e8b9f8775672b036b0ada59480bdca3"
+}

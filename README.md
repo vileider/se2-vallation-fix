@@ -6,7 +6,7 @@ Jeśli kontrakt lotu jest aktywny i gra nie zaliczyła dotarcia do stacji, otwó
 
 ## Instalacja
 
-Na instancji AMP z szablonem obsługującym Vallation Fix wejdź w **Konfiguracja → Dodatki → Mody Steam i pluginy GitHub**. Kliknij **+**, wklej `https://github.com/vileider/se2-vallation-fix`, zapisz listę i uruchom ponownie serwer. AMP pobierze i zweryfikuje bibliotekę `dist/0.1.0/VallationFix.dll`. Gracze korzystają z dotychczasowego klienta Y51. [Szablon AMP](https://github.com/vileider/se2-ubuntu-amp)
+W szablonie AMP od v6 otwórz **Configuration → Space Engineers 2 → Dodatki → Mody Steam i pluginy GitHub**. Kliknij **+**, wklej `https://github.com/vileider/se2-vallation-fix` i zapisz. Gdy gra jest zatrzymana, kliknij **Status → Update**, a po zakończeniu **Start**. Szablon odczyta `se2-addon.json` i sprawdzi sumę SHA-256 biblioteki. Zwykły restart zachowuje zainstalowaną wersję. Gracze korzystają z dotychczasowego klienta Y51. [Szablon AMP](https://github.com/vileider/se2-ubuntu-amp)
 
 ### Instalacja ręczna
 
